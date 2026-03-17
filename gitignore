@@ -1,0 +1,16 @@
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# HuggingFace model cache (re-downloads on deploy, use HF_HOME for persistence)
+# Uncomment below if you want to exclude model cache
+# ~/.cache/huggingface/

@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn==0.30.0
+sqlalchemy==2.0.36
+yfinance==0.2.43
+pandas>=2.0.0
+numpy==1.26.4
+requests==2.32.3
+transformers==4.44.2
+torch==2.4.1
+faiss-cpu==1.8.0
+scikit-learn==1.5.2
+python-multipart==0.0.9
